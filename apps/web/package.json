@@ -49,7 +49,7 @@
   },
   "devDependencies": {
     "@next/bundle-analyzer": "13.4.19",
-    "@next/env": "13.4.19",
+    "@next/env": "13.5.11",
     "@playwright/test": "1.41.2",
     "@sentry/nextjs": "7.69.0",
     "@size-limit/file": "8.2.6",
